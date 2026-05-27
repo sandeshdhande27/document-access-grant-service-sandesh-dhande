@@ -1,0 +1,10 @@
+- Built FastAPI async REST service using PostgreSQL + SQLAlchemy Async ORM
+- Added schema-based tables under grants_svc
+- Implemented grant creation, revoke, list, and status APIs
+- Added business validations:
+  - expiry must be future
+  - only one active grant per document/user
+  - only creator can revoke
+- Added integration and unit tests using pytest + httpx
+- Used dependency override for isolated async DB testing
+- Seed endpoint added for test data setup

@@ -1,0 +1,18 @@
+[project]
+name = "document-access-grant-service"
+version = "0.1.0"
+description = "Document Access Grant Service"
+requires-python = ">=3.11"
+
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "sqlalchemy",
+    "asyncpg",
+    "alembic",
+    "pydantic",
+    "pydantic-settings",
+    "pytest",
+    "pytest-asyncio",
+    "httpx",
+]
